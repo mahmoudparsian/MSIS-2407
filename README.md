@@ -272,6 +272,7 @@ All in [`course_information/`](course_information/):
 |---|---|
 | [`ASSIGNMENTS_and_GRADING.md`](course_information/ASSIGNMENTS_and_GRADING.md) | Grading weights, how each session's lab works, attendance and late policies, Final Exam format |
 | [`ACADEMIC_CONDUCT.md`](course_information/ACADEMIC_CONDUCT.md) | Academic integrity expectations |
+| [`EXAM_DEVICE_POLICY.md`](course_information/EXAM_DEVICE_POLICY.md) | Phones and devices during the Final Exam: put away, not visible (login only in the first 2 minutes) |
 | [`QUESTIONS_and_OFFICE_HOURS.md`](course_information/QUESTIONS_and_OFFICE_HOURS.md) | How to get help; office hours (days, times, room, Zoom) |
 | [`LAPTOP.md`](course_information/LAPTOP.md) | Laptop requirement for in-class labs |
 | [`REQUIRED_SOFTWARE.md`](course_information/REQUIRED_SOFTWARE.md) | Every tool used in the course and why |
