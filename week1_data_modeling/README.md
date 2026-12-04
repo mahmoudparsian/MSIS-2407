@@ -2,6 +2,8 @@
 
 [← Course home](../README.md) · **Week 1 of 5** · [Week 2 →](../week2_relational_database_design/README.md)
 
+⬇️ **No git?** Download this week as one ZIP: [`week1_data_modeling.zip`](https://github.com/mahmoudparsian/MSIS-2407/releases/download/weekly-zips/week1_data_modeling.zip) — [how to unzip and run](../course_information/DOWNLOADING_COURSE_FILES.md)
+
 Before a database can be built, it has to be *designed*. This week moves from
 using data to modeling it: what kinds of data an organization manages, and how
 to capture a business's entities, attributes, and relationships in an ER

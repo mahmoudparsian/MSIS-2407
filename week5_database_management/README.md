@@ -2,6 +2,8 @@
 
 [← Week 4](../week4_data_warehousing/README.md) · [Course home](../README.md) · **Week 5 of 5**
 
+⬇️ **No git?** Download this week as one ZIP: [`week5_database_management.zip`](https://github.com/mahmoudparsian/MSIS-2407/releases/download/weekly-zips/week5_database_management.zip) — [how to unzip and run](../course_information/DOWNLOADING_COURSE_FILES.md)
+
 A database that works is not finished — it has to stay secure, recoverable,
 and trustworthy. This week takes the database administrator's view: who may
 see the data, and what happens when something goes wrong.

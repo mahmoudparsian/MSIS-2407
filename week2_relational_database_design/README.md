@@ -2,6 +2,8 @@
 
 [← Week 1](../week1_data_modeling/README.md) · [Course home](../README.md) · **Week 2 of 5** · [Week 3 →](../week3_database_implementation/README.md)
 
+⬇️ **No git?** Download this week as one ZIP: [`week2_relational_database_design.zip`](https://github.com/mahmoudparsian/MSIS-2407/releases/download/weekly-zips/week2_relational_database_design.zip) — [how to unzip and run](../course_information/DOWNLOADING_COURSE_FILES.md)
+
 This week turns an ER model into relational tables, then tests that design
 with functional dependencies and normalizes it — so each fact is stored once
 and the anomalies of a "wide" table disappear.

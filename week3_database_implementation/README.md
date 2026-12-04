@@ -2,6 +2,8 @@
 
 [← Week 2](../week2_relational_database_design/README.md) · [Course home](../README.md) · **Week 3 of 5** · [Week 4 →](../week4_data_warehousing/README.md)
 
+⬇️ **No git?** Download this week as one ZIP: [`week3_database_implementation.zip`](https://github.com/mahmoudparsian/MSIS-2407/releases/download/weekly-zips/week3_database_implementation.zip) — [how to unzip and run](../course_information/DOWNLOADING_COURSE_FILES.md)
+
 This week builds the design for real: typed tables with constraints, loading
 and validating messy data, making queries fast with indexes, and keeping data
 correct with transactions — in DuckDB, with MySQL for contrast.

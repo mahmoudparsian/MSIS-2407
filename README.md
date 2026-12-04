@@ -146,19 +146,19 @@ in [`ASSIGNMENTS_and_GRADING.md`](course_information/ASSIGNMENTS_and_GRADING.md)
    DuckDB is new to you, the
    [DuckDB 101 slides](5_weeks_outline/duckdb_introduction/duckdb_101_slides.pdf).
 
-**Getting the course files:** go to
-**<https://github.com/mahmoudparsian/MSIS-2407>**, click **Code → Download
-ZIP**, and unzip `MSIS-2407-main.zip` — you get a folder called
-`MSIS-2407-main`. Or, if you use Git:
+**Getting the course files** — three ways, all explained in
+[`DOWNLOADING_COURSE_FILES.md`](course_information/DOWNLOADING_COURSE_FILES.md):
 
-```bash
-git clone https://github.com/mahmoudparsian/MSIS-2407.git
-```
+1. **In your web browser:** read everything at
+   **<https://github.com/mahmoudparsian/MSIS-2407>**.
+2. **One ZIP per week / per session's labs** (no git needed) — the links are
+   on that page and at the top of each week's `README.md`.
+3. **GitHub Desktop** (optional, free GitHub account): the whole course,
+   updated with one click.
 
-Download again (or `git pull`) each session to pick up newly released labs,
-and work on a renamed copy of each lab so updates never overwrite your work.
-*Optional:* get every update with one click, no command line —
-[GitHub Desktop](course_information/GITHUB_DESKTOP.md).
+Already use Git? `git clone https://github.com/mahmoudparsian/MSIS-2407.git`,
+then `git pull` each session. Whichever way you choose, work on a renamed copy
+of each lab so updates never overwrite your work.
 
 ---
 
@@ -274,7 +274,7 @@ All in [`course_information/`](course_information/):
 | [`ASSIGNMENTS_and_GRADING.md`](course_information/ASSIGNMENTS_and_GRADING.md) | Grading weights, how each session's lab works, attendance and late policies, Final Exam format |
 | [`ACADEMIC_CONDUCT.md`](course_information/ACADEMIC_CONDUCT.md) | Academic integrity expectations |
 | [`EXAM_DEVICE_POLICY.md`](course_information/EXAM_DEVICE_POLICY.md) | Phones and devices during the Final Exam: put away, not visible (login only in the first 2 minutes) |
-| [`GITHUB_DESKTOP.md`](course_information/GITHUB_DESKTOP.md) | *Optional:* get every course update with one click in GitHub Desktop (no account, no command line) |
+| [`DOWNLOADING_COURSE_FILES.md`](course_information/DOWNLOADING_COURSE_FILES.md) | Three ways to get the course files: web browser, one ZIP per week / per session's labs, or GitHub Desktop (optional) |
 | [`QUESTIONS_and_OFFICE_HOURS.md`](course_information/QUESTIONS_and_OFFICE_HOURS.md) | How to get help; office hours (days, times, room, Zoom) |
 | [`LAPTOP.md`](course_information/LAPTOP.md) | Laptop requirement for in-class labs |
 | [`REQUIRED_SOFTWARE.md`](course_information/REQUIRED_SOFTWARE.md) | Every tool used in the course and why |

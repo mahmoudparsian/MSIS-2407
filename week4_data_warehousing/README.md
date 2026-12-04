@@ -2,6 +2,8 @@
 
 [← Week 3](../week3_database_implementation/README.md) · [Course home](../README.md) · **Week 4 of 5** · [Week 5 →](../week5_database_management/README.md)
 
+⬇️ **No git?** Download this week as one ZIP: [`week4_data_warehousing.zip`](https://github.com/mahmoudparsian/MSIS-2407/releases/download/weekly-zips/week4_data_warehousing.zip) — [how to unzip and run](../course_information/DOWNLOADING_COURSE_FILES.md)
+
 Operational databases are built for recording transactions; analysis needs a
 different design. This week builds a data warehouse with a star schema, then
 steps outside the relational model to compare it with object-oriented and

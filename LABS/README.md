@@ -59,12 +59,14 @@ memo or SQL file the lab asks for, and submit on Camino.
 
 ### Getting new labs
 
-- **Downloaded the ZIP?** Download the repository again after each session's
-  labs are released.
+- **No git?** Each released session is one ZIP (`week1_lab1.zip` …
+  `week5_lab2.zip`): links and steps in
+  [`DOWNLOADING_COURSE_FILES.md`](../course_information/DOWNLOADING_COURSE_FILES.md).
+- **GitHub Desktop?** Click **Fetch origin**, then **Pull origin**.
 - **Cloned with Git?** Run `git pull`.
 
-Either way, **copy each lab into your own work folder before you start**, so
-an update never overwrites your work.
+Either way, **work on a renamed copy of each lab**, so an update never
+overwrites your work.
 
 ---
 
