@@ -102,7 +102,7 @@ Sample rows (Week 2 dataset):
 # ⚠️ Problems
 
 - customer repeated (`customer_name`, `customer_email`)
-- product repeated (`product_name`, `category`, `price`)
+- product facts (`product_name`, `category`, `price`) would repeat on every order of the same product — not visible yet in these 5 rows, but the design allows it
 - 👉 inconsistent-data risk, exactly as diagnosed in Part 1
 
 We'll fix this same table, step by step, across the next three normal forms.

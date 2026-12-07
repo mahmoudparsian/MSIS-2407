@@ -274,7 +274,7 @@ def _(albums, artists, mo):
         FROM artists a
         LEFT JOIN albums al ON al.artist_id = a.artist_id
         GROUP BY a.artist_name
-        ORDER BY num_albums DESC;
+        ORDER BY num_albums DESC, a.artist_name;
         """
     )
     return

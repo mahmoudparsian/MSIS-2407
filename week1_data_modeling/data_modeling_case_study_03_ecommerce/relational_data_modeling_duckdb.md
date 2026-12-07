@@ -515,7 +515,7 @@ This is genuinely how many real projects start — a report export, not a design
 
 Querying this table live in DuckDB exposes three classic problems:
 
-**Update anomaly** — Ana Diaz's email is stored on two separate rows. Fixing a typo means updating *every row she appears on*, and it is trivial to update one and miss the other, leaving contradictory data:
+**Update anomaly** — Ana Diaz's email is stored on three rows (one per order line). Fixing a typo means updating *every row she appears on*, and it is trivial to update one and miss the other, leaving contradictory data:
 
 ---
 
@@ -531,7 +531,8 @@ WHERE customer_name = 'Ana Diaz';
 ```
  order_id | customer_name | customer_email
      1001 | Ana Diaz      | ana@example.com
-     1003 | Ana Diaz      | ana@example.com     <- both must change together
+     1001 | Ana Diaz      | ana@example.com
+     1003 | Ana Diaz      | ana@example.com     <- all three must change together
 ```
 
 **Insertion anomaly** — We cannot record a new product in the catalog until someone actually orders it, because there is no standalone place to put product facts.
@@ -816,6 +817,13 @@ Translation rules we've now applied throughout:
 | `product_suppliers` | M:N: who supplies what, at what cost | `(product_id, supplier_id)` |
 | `warehouses` | stocking locations | `warehouse_id` |
 | `inventory` | M:N: stock levels per product per warehouse | `(product_id, warehouse_id)` |
+
+---
+
+# The Finalized Table List (15 Tables) (cont.)
+
+| Table | Purpose | Primary Key |
+|---|---|---|
 | `orders` | purchase transactions | `order_id` |
 | `order_items` | line items within an order | `(order_id, line_number)` |
 | `coupons` | discount codes | `coupon_id` |

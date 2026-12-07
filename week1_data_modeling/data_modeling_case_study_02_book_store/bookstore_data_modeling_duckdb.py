@@ -372,7 +372,7 @@ def _(books, mo, publishers):
         FROM books b
         JOIN publishers p ON p.publisher_id = b.publisher_id
         GROUP BY p.publisher_name
-        ORDER BY num_books DESC;
+        ORDER BY num_books DESC, avg_price DESC;
         """
     )
     return

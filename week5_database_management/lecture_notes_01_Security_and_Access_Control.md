@@ -47,7 +47,7 @@ The third is the one organizations discover they needed **after** an incident.
 # 👥 Role-based access control (RBAC)
 
 Do **not** grant permissions to people. Grant them to **roles**, and put people in
-roles.
+roles. PostgreSQL syntax (DuckDB has no users or roles):
 
 ```sql
 CREATE ROLE analyst;

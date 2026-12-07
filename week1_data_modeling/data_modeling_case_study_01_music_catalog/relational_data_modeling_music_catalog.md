@@ -277,7 +277,7 @@ SELECT a.artist_name,
 FROM artists a 
 LEFT JOIN albums al ON al.artist_id = a.artist_id
 GROUP BY a.artist_name 
-ORDER BY num_albums DESC;
+ORDER BY num_albums DESC, a.artist_name;
 ```
 ```
   artist_name     | num_albums
@@ -286,6 +286,10 @@ ORDER BY num_albums DESC;
     Beyoncé       |     1
  Fontaines D.C.   |     0
 ```
+
+---
+
+# Query 4 & 5 — Albums per Artist, Artists With No Albums Yet (cont.)
 
 ```sql
 SELECT a.artist_name 

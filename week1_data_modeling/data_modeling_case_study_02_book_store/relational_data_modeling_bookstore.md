@@ -298,7 +298,7 @@ This is genuinely how most projects start: a report export, not a design.
 
 Querying this table live in DuckDB exposes the classic problems:
 
-**Update anomaly** — Grace Lee's email is stored on two separate rows. Fixing a typo means finding and updating *every* row she appears on:
+**Update anomaly** — Grace Lee's email is stored on three rows (one per order line). Fixing a typo means finding and updating *every* row she appears on:
 
 ```sql
 SELECT order_id, 
@@ -315,7 +315,8 @@ WHERE customer_name = 'Grace Lee';
 ```
  order_id | customer_name | customer_email
    5001   | Grace Lee     | grace.lee@example.com
-   5003   | Grace Lee     | grace.lee@example.com    <- both must change together
+   5001   | Grace Lee     | grace.lee@example.com
+   5003   | Grace Lee     | grace.lee@example.com    <- all three must change together
 ```
 
 **Insertion anomaly** — we cannot add a new book to the catalog until someone actually orders it; there's no standalone place to record catalog facts.
@@ -749,11 +750,27 @@ FROM order_items oi JOIN books b ON b.book_id=oi.book_id JOIN authors a ON a.aut
 GROUP BY author ORDER BY revenue DESC;
 ```
 ```
-      author       | revenue          publisher_name    | num_books | avg_price
- Haruki Murakami    |  32.98           Knopf              |     2     |  16.49
- Delia Owens         |  29.00          Crown Publishing   |     2     |  15.50
- Andy Weir           |  24.98          Putnam             |     1     |  14.50
- James Clear         |  18.00
+      author      | revenue
+ Haruki Murakami  |  32.98
+ Delia Owens      |  29.00
+ Andy Weir        |  24.98
+ James Clear      |  18.00
+```
+
+---
+
+# Query 4 & 5 — Revenue by Author, Catalog by Publisher (cont.)
+
+```sql
+SELECT p.publisher_name, COUNT(*) AS num_books, ROUND(AVG(b.price), 2) AS avg_price
+FROM books b JOIN publishers p ON p.publisher_id = b.publisher_id
+GROUP BY p.publisher_name ORDER BY num_books DESC, avg_price DESC;
+```
+```
+  publisher_name  | num_books | avg_price
+ Knopf            |     2     |   16.49
+ Crown Publishing |     2     |   15.50
+ Putnam           |     1     |   14.50
 ```
 
 Both queries are only possible because `authors` and `publishers` are separate, normalized tables rather than repeated text baked into every `books` row (exactly the redundancy 3NF eliminated in Part 3).

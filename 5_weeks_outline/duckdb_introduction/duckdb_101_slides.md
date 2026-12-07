@@ -137,7 +137,8 @@ DuckDB automatically:
 
 ### Slide 8 — Creating a Table from CSV
 
-Convert CSV → table:
+Convert CSV → table (the course copy of `orders.csv` is in
+`datasets/oltp_database/`; use that path or copy the file next to your notebook):
 
 ```sql
 CREATE OR REPLACE TABLE orders AS
@@ -158,7 +159,7 @@ SELECT customer_id,
        COUNT(order_id) AS num_orders
 FROM orders
 GROUP BY customer_id
-ORDER BY num_orders DESC
+ORDER BY num_orders DESC, customer_id
 LIMIT 10;
 ```
 

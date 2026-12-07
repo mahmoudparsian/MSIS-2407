@@ -88,7 +88,7 @@ Common threats:
 
 # Slide 7 — Access Control
 
-Example:
+Example (MySQL):
 
 ```sql
 CREATE USER 'analyst'@'localhost'

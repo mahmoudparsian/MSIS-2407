@@ -225,10 +225,10 @@ ORDER BY hops, obj;
 | dash_ceo | 4 |
 
 Changing a customer column can reach the CEO's dashboard four steps away.
-`MIN(hops)` matters when an object is reachable by two routes (`fct_sales` is fed
-by both `stg_orders` and `dim_customer`). Real lineage graphs can contain
-mistakes that form a loop — carry the visited path and stop on revisit, exactly
-as in Week 1.
+`MIN(hops)` matters when an object is reachable by two routes (here, if
+`raw_customers` also fed `stg_orders`, `fct_sales` would be reached twice).
+Real lineage graphs can contain mistakes that form a loop — carry the visited
+path and stop on revisit, exactly as in Week 1.
 
 ---
 
