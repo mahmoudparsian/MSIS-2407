@@ -82,7 +82,7 @@ import duckdb
 print(duckdb.__version__)
 ```
 
-Example output (the course needs **1.0 or newer**):
+Example output (the course needs **2.0 or newer**):
 
 ```
 2.x.x

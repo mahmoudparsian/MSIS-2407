@@ -229,9 +229,9 @@ A clickstream log landing in a data lake as raw JSON, one event per line, with
 **no schema check at write time**:
 
 ```json
-{"event": "page_view", "user": "u123", "url": "/checkout", "ts": "2026-08-01T10:02:00Z"}
-{"event": "page_view", "user": "u456", "url": "/home", "ts": "2026-08-01T10:02:05Z", "referrer": "google.com"}
-{"event": "purchase", "user": "u123", "amount": 49.99, "ts": "2026-08-01T10:05:00Z"}
+{"event":"page_view","user":"u123","url":"/checkout","ts":"2026-08-01T10:02:00Z"}
+{"event":"page_view","user":"u456","url":"/home","ts":"2026-08-01T10:02:05Z","referrer":"google.com"}
+{"event":"purchase","user":"u123","amount":49.99,"ts":"2026-08-01T10:05:00Z"}
 ```
 
 ---
@@ -840,7 +840,7 @@ fact like `seats` belongs to is this exact idea.
 # 🔁 Self-Referencing Relationships
 
 Sometimes an entity relates to **itself**. Example: a product `category` can have
-a parent category (Electronics → Laptops → Gaming Laptops).
+a parent category (Electronics → Computers → Laptops → Gaming Laptops).
 
 ```
 Category 1───< Category     (parent / child)
@@ -947,6 +947,8 @@ pick whichever your tool supports.
 ---
 
 # 🧠 Full ER Diagram Example (cont.)
+
+<style scoped>pre, pre code { font-size: 15px; line-height: 1.2; }</style>
 
 ```mermaid
 erDiagram

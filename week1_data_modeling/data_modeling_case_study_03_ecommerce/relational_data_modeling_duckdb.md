@@ -615,7 +615,7 @@ Fix: split them out.
 
 # 2NF — Eliminate Partial Dependencies (cont.)
 
-```sql
+```text
 CREATE TABLE n2_orders (
    order_id PK, 
    order_date, 
@@ -677,7 +677,7 @@ and `categories`, and mint **surrogate keys** since
 
 # 3NF — Eliminate Transitive Dependencies (cont.)
 
-```sql
+```text
 CREATE TABLE n3_customers  (
    customer_id PK, 
    customer_name, 

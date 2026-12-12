@@ -136,13 +136,14 @@ catch this; transformation does.
 ```sql
 SELECT
     order_id,
-    CAST(price AS INTEGER)    AS price,
-    CAST(quantity AS INTEGER) AS quantity
+    CAST(price AS DECIMAL(10,2)) AS price,
+    CAST(quantity AS INTEGER)    AS quantity
 FROM raw_orders;
 ```
 
-`CAST` converts a column to the type you actually need — here, ensuring
-`price` and `quantity` are numeric before they reach a business rule.
+`CAST` converts a column to the type you actually need — here, `price`
+becomes `DECIMAL(10,2)` (exact cents for money) and `quantity` an `INTEGER`,
+before they reach a business rule.
 
 ---
 

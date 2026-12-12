@@ -364,7 +364,7 @@ never one row per order.**
 *and* every non-key attribute depends on the 
 **entire** primary key, not just part of a composite key.
 
-```sql
+```text
 CREATE TABLE n2_orders (
    order_id PK, 
    order_date, 
@@ -418,7 +418,7 @@ names are not safe real-world identifiers (they can collide).
 
 # 3NF — Eliminate Transitive Dependencies (cont.)
 
-```sql
+```text
 CREATE TABLE n3_customers  (
    customer_id PK, 
    customer_name, 
